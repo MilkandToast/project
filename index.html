@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tswaledi Kabelo Makgolane — Full-Stack Software Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     HEADER / NAV
+     ════════════════════════════════════════ -->
+<header id="mainHeader">
+    <nav>
+        <div class="logo" onclick="showPage('home')">TKMakgolane</div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+            <li><a href="#" class="nav-link" data-page="about">About</a></li>
+            <li><a href="#" class="nav-link" data-page="projects">Projects</a></li>
+            <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+        <!-- Mobile hamburger -->
+        <button class="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+</header>
+
+<!-- ════════════════════════════════════════
+     HOME
+     ════════════════════════════════════════ -->
+<main>
+<section id="home" class="page active">
+    <div class="home-hero">
+        <!-- Ambient glow (decorative) -->
+        <div class="hero-glow" aria-hidden="true"></div>
+
+        <h1 class="hero-title">Full-Stack<br>Software Developer</h1>
+
+        <p class="hero-intro">
+            I am a full-stack software developer with experience in both frontend
+            and backend development. I build reliable, scalable applications with
+            clean code, solid database design, and well-structured APIs.
+        </p>
+
+        <!-- Two-column skill lists -->
+        <div class="hero-skills-grid">
+            <div class="hero-skill-block">
+                <h3 class="hero-skill-title">
+                    <span class="title-accent"></span>Programming Languages
+                </h3>
+                <ul class="hero-skill-list">
+                    <li>Java</li>
+                    <li>Kotlin</li>
+                    <li>SQL</li>
+                    <li>JavaScript</li>
+                    <li>C</li>
+                    <li>C++</li>
+                    <li>C#</li>
+                </ul>
+            </div>
+
+            <div class="hero-skill-block">
+                <h3 class="hero-skill-title">
+                    <span class="title-accent"></span>Technical Skills
+                </h3>
+                <ul class="hero-skill-list">
+                    <li>Frontend development (HTML, CSS, JavaScript, React)</li>
+                    <li>Backend development &amp; REST APIs</li>
+                    <li>Database design &amp; management</li>
+                    <li>Android development (Jetpack Compose)</li>
+                    <li>Git &amp; GitHub</li>
+                    <li>Linux fundamentals</li>
+                    <li>Basic Docker</li>
+                    <li>Debugging &amp; troubleshooting</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CV download button -->
+        <a href="Tswaledi_Kabelo_Makgolane_CV.pdf" class="btn-cv" download>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download CV
+        </a>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     ABOUT
+     ════════════════════════════════════════ -->
+<section id="about" class="page">
+    <div class="section-inner">
+        <div class="section-header">
+            <p class="section-eyebrow">Who I Am</p>
+            <h2 class="section-title">About Me</h2>
+            <div class="section-rule"></div>
+        </div>
+
+        <div class="about-layout">
+            <!-- Bio column -->
+            <div class="about-bio">
+                <div class="about-card">
+                    <h3>Introduction</h3>
+                    <p>
+                        Hello! I'm a junior full-stack software developer with a Diploma
+                        in Information Technology (Software Development) from Rosebank College.
+                        My journey began with a passion for understanding how software systems
+                        work, which has evolved into building Android, web, and desktop applications
+                        using modern technologies.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <h3>What I Do</h3>
+                    <p>
+                        I specialize in full-stack development, working across the entire software
+                        lifecycle — from designing clean user interfaces to building robust REST APIs
+                        and managing databases. I have hands-on experience with Android development
+                        using Jetpack Compose, web applications, and cross-platform desktop tools.
+                        I value clean code, solid architecture, and maintainable software.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <h3>Experience &amp; Learning</h3>
+                    <p>
+                        I've gained practical experience through real-world projects and an IT
+                        internship at Technology Corporate Management (TCM), where I supported
+                        production systems and handled troubleshooting. I'm currently expanding
+                        my skills through Harvard's CS50x course while actively maintaining a
+                        public GitHub portfolio with personal projects.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Info sidebar -->
+            <aside class="about-info-box">
+                <h3 class="info-box-title">Quick Info</h3>
+                <div class="info-row">
+                    <span class="info-label">Name</span>
+                    <span class="info-value">Tswaledi Kabelo Makgolane</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Pretoria, South Africa</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Education</span>
+                    <span class="info-value">Diploma in IT (Software Dev)</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Tech Focus</span>
+                    <span class="info-value">Full-Stack (Frontend + Backend)</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Languages</span>
+                    <span class="info-value">Java, Kotlin, SQL, JavaScript, C, C#</span>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     PROJECTS
+     ════════════════════════════════════════ -->
+<section id="projects" class="page">
+    <div class="section-inner">
+        <div class="section-header">
+            <p class="section-eyebrow">What I've Built</p>
+            <h2 class="section-title">Projects</h2>
+            <div class="section-rule"></div>
+
+            <div class="projects-list">
+                <p class="projects-list-title">Featured projects on my GitHub:</p>
+                <ul class="projects-bullets">
+                    <li>QuickNotes</li>
+                    <li>Storage Visualizer</li>
+                    <li>Church Website</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1: QuickNotes -->
+            <article class="project-card">
+                <div class="project-number">01</div>
+
+                <a href="https://github.com/MilkandToast/QuickNotesPOE.git" target="_blank" rel="noopener" class="project-github" aria-label="QuickNotes GitHub">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12a12 12 0 0 0 8.21 11.39c.6.11.82-.26.82-.58
+                        0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61
+                        -.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73
+                        1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1
+                        .11-.78.42-1.31.76-1.61-2.67-.3-5.48-1.33-5.48-5.93
+                        0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17
+                        0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0
+                        C17.99 5.3 19 5.62 19 5.62c.66 1.65.25 2.87.12 3.17
+                        .77.84 1.24 1.91 1.24 3.22
+                        0 4.61-2.81 5.63-5.49 5.93.43.37.81 1.1.81 2.22
+                        0 1.61-.01 2.9-.01 3.29 0 .32.21.7.82.58A12 12 0 0 0 24 12
+                        C24 5.37 18.63 0 12 0z"/>
+                    </svg>
+                </a>
+
+                <h3 class="project-title">QuickNotes</h3>
+                <p class="project-summary">
+                    Android CRUD note-taking app with Firebase authentication and offline support.
+                </p>
+                <div class="project-tags">
+                    <span class="tag">Kotlin</span>
+                    <span class="tag">Jetpack Compose</span>
+                    <span class="tag">Firebase Firestore</span>
+                    <span class="tag">Google Sign-In</span>
+                    <span class="tag">Room</span>
+                    <span class="tag">CRUD</span>
+                </div>
+            </article>
+
+            <!-- Project 2: Storage Visualizer -->
+            <article class="project-card">
+                <div class="project-number">02</div>
+
+                <a href="https://github.com/MilkandToast/Storage-Visualizer.git" target="_blank" rel="noopener" class="project-github" aria-label="Storage Visualizer GitHub">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12a12 12 0 0 0 8.21 11.39c.6.11.82-.26.82-.58
+                        0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61
+                        -.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73
+                        1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1
+                        .11-.78.42-1.31.76-1.61-2.67-.3-5.48-1.33-5.48-5.93
+                        0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17
+                        0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0
+                        C17.99 5.3 19 5.62 19 5.62c.66 1.65.25 2.87.12 3.17
+                        .77.84 1.24 1.91 1.24 3.22
+                        0 4.61-2.81 5.63-5.49 5.93.43.37.81 1.1.81 2.22
+                        0 1.61-.01 2.9-.01 3.29 0 .32.21.7.82.58A12 12 0 0 0 24 12
+                        C24 5.37 18.63 0 12 0z"/>
+                    </svg>
+                </a>
+
+                <h3 class="project-title">Storage Visualizer</h3>
+                <p class="project-summary">
+                    Cross-platform desktop application that scans and visualizes disk usage with interactive charts.
+                </p>
+                <div class="project-tags">
+                    <span class="tag">Electron</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">HTML5 Canvas</span>
+                    <span class="tag">IPC Architecture</span>
+                </div>
+            </article>
+
+            <!-- Project 3: Church Website -->
+            <article class="project-card">
+                <div class="project-number">03</div>
+
+                <a href="https://github.com/MilkandToast/ChurchWebsite.git" target="_blank" rel="noopener" class="project-github" aria-label="Church Website GitHub">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                        <path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12a12 12 0 0 0 8.21 11.39c.6.11.82-.26.82-.58
+                        0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61
+                        -.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73
+                        1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1
+                        .11-.78.42-1.31.76-1.61-2.67-.3-5.48-1.33-5.48-5.93
+                        0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17
+                        0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0
+                        C17.99 5.3 19 5.62 19 5.62c.66 1.65.25 2.87.12 3.17
+                        .77.84 1.24 1.91 1.24 3.22
+                        0 4.61-2.81 5.63-5.49 5.93.43.37.81 1.1.81 2.22
+                        0 1.61-.01 2.9-.01 3.29 0 .32.21.7.82.58A12 12 0 0 0 24 12
+                        C24 5.37 18.63 0 12 0z"/>
+                    </svg>
+                </a>
+
+                <h3 class="project-title">Church Website</h3>
+                <p class="project-summary">
+                    Minimal responsive static website built for a local church community.
+                </p>
+                <div class="project-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">Responsive Design</span>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     SKILLS
+     ════════════════════════════════════════ -->
+<section id="skills" class="page">
+    <div class="section-inner">
+        <div class="section-header">
+            <p class="section-eyebrow">What I Know</p>
+            <h2 class="section-title">Skills &amp; Expertise</h2>
+            <div class="section-rule"></div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category">
+            <div class="skill-cat-header">
+                <h3>Frontend</h3>
+                <div class="skill-cat-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-chip" data-label="HTML &amp; CSS">
+                    <span class="chip-label">HTML &amp; CSS</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip" data-label="JavaScript">
+                    <span class="chip-label">JavaScript</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip" data-label="React">
+                    <span class="chip-label">React (Basics)</span>
+                    <span class="chip-dot chip-dot--mid"></span>
+                </div>
+                <div class="skill-chip" data-label="Responsive Design">
+                    <span class="chip-label">Responsive Design</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category">
+            <div class="skill-cat-header">
+                <h3>Backend &amp; Mobile</h3>
+                <div class="skill-cat-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-chip">
+                    <span class="chip-label">Java</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">Kotlin</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">C / C++ / C#</span>
+                    <span class="chip-dot chip-dot--mid"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">Android (Jetpack Compose)</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">REST APIs</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">SQL Databases</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">Database Design</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category">
+            <div class="skill-cat-header">
+                <h3>Tools &amp; Platforms</h3>
+                <div class="skill-cat-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-chip">
+                    <span class="chip-label">Git &amp; GitHub</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">Android Studio</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">VS Code</span>
+                    <span class="chip-dot chip-dot--high"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">Linux</span>
+                    <span class="chip-dot chip-dot--mid"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">Docker</span>
+                    <span class="chip-dot chip-dot--low"></span>
+                </div>
+                <div class="skill-chip">
+                    <span class="chip-label">Electron</span>
+                    <span class="chip-dot chip-dot--mid"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="skill-legend">
+            <span class="legend-item"><span class="chip-dot chip-dot--high"></span> Proficient</span>
+            <span class="legend-item"><span class="chip-dot chip-dot--mid"></span> Intermediate</span>
+            <span class="legend-item"><span class="chip-dot chip-dot--low"></span> Learning</span>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     CONTACT
+     ════════════════════════════════════════ -->
+<section id="contact" class="page">
+    <div class="section-inner">
+        <div class="section-header">
+            <p class="section-eyebrow">Say Hello</p>
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="section-rule"></div>
+        </div>
+
+        <div class="contact-layout">
+            <!-- Info panel -->
+            <aside class="contact-info">
+                <h3>Contact Info</h3>
+
+                <div class="contact-row">
+                    <div class="contact-icon-wrap">📧</div>
+                    <div class="contact-detail">
+                        <strong>Email</strong>
+                        <span>makgolane80@gmail.com</span>
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <div class="contact-icon-wrap">📍</div>
+                    <div class="contact-detail">
+                        <strong>Location</strong>
+                        <span>Pretoria, South Africa</span>
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <div class="contact-icon-wrap">💼</div>
+                    <div class="contact-detail">
+                        <strong>Availability</strong>
+                        <span>Open to opportunities</span>
+                    </div>
+                </div>
+
+                <!-- Social links -->
+                <div class="social-links">
+                    <a href="https://github.com/MilkandToast" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        GitHub
+                    </a>
+                    <a href="www.linkedin.com/in/kabelo-makgolane-23b5b5172" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        LinkedIn
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Contact form -->
+            <form class="contact-form" id="contactForm" novalidate>
+                <h3>Send a Message</h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contactName">Name</label>
+                        <input type="text" id="contactName" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email</label>
+                        <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="contactSubject">Subject</label>
+                    <input type="text" id="contactSubject" name="subject" placeholder="What's this about?">
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" name="message" placeholder="Your message…" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    Send Message
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+
+                <!-- Feedback toast (hidden by default) -->
+                <p class="form-toast" id="formToast">Message sent! I'll get back to you soon.</p>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- ════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════ -->
+<footer>
+    <p class="footer-text">&copy; 2025 Tswaledi Kabelo Makgolane. All rights reserved.</p>
+</footer>
+
+<!-- ════════════════════════════════════════
+     SCRIPTS
+     ════════════════════════════════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  emailjs.init("NV4iYCW4Rsw23_4ju");
+</script>
+<script src="main.js"></script>
+</body>
+</html>
+
+
+</body>
+</html>
